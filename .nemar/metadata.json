@@ -1,0 +1,155 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Karpowicz, Brianna M.": {
+      "orcid": "0000-0001-6519-4641",
+      "affiliations": [
+        {
+          "name": "Georgia Tech-Emory University"
+        }
+      ]
+    },
+    "Ali, Yahia H.": {
+      "orcid": "0000-0001-8618-3837",
+      "affiliations": [
+        {
+          "name": "Georgia Tech-Emory University"
+        }
+      ]
+    },
+    "Wimalasena, Lahiru N.": {
+      "orcid": "0000-0002-8611-0192",
+      "affiliations": [
+        {
+          "name": "Georgia Tech-Emory University"
+        }
+      ]
+    },
+    "Sedler, Andrew R.": {
+      "orcid": "0000-0001-9480-0698",
+      "affiliations": [
+        {
+          "name": "Georgia Tech-Emory University"
+        }
+      ]
+    },
+    "Keshtkaran, Mohammad Reza": {},
+    "Bodkin, Kevin": {
+      "orcid": "0000-0002-6329-7353"
+    },
+    "Ma, Xuan": {
+      "orcid": "0000-0003-3352-1905",
+      "affiliations": [
+        {
+          "name": "Northwestern University",
+          "identifier": "https://ror.org/000e0be47",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Rubin, Daniel B.": {
+      "orcid": "0000-0001-6982-9587"
+    },
+    "Williams, Ziv M.": {
+      "orcid": "0000-0002-0017-0048"
+    },
+    "Cash, Sydney S.": {},
+    "Hochberg, Leigh R.": {
+      "orcid": "0000-0003-0261-2273"
+    },
+    "Miller, Lee E.": {
+      "orcid": "0000-0001-8675-7140",
+      "affiliations": [
+        {
+          "name": "Northwestern University",
+          "identifier": "https://ror.org/000e0be47",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Pandarinath, Chethan": {
+      "orcid": "0000-0003-1241-1432",
+      "affiliations": [
+        {
+          "name": "Georgia Tech-Emory University"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.q83bk3jtp",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41467-025-59652-y",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2022.04.06.487388",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001431",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001431",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data from: Stabilizing brain-computer interfaces through alignment of latent dynamics",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "114 MB (9 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Intracortical brain-computer interface recordings from one participant (T11) in the BrainGate2 pilot clinical trial, performing a 2D center-out cursor control task to four targets. Data come from two sessions using 192-channel dual Utah microelectrode arrays, provided as 20 ms binned threshold crossings (50 Hz) with cursor and target kinematics and trial events. The dataset supports research on stabilizing brain-computer interfaces through alignment of latent neural dynamics.",
+  "methods_description": "30 kHz intracortical recordings from dual Utah microelectrode arrays (192 channels) were downsampled and threshold crossings were aggregated into 20 ms bins (50 Hz). The participant performed a 2D center-out cursor task with four targets over two sessions. Original NWB files were converted to BIDS-iEEG with BrainVision files for neural data and kinematics, and trial events were written to TSV.",
+  "keywords": [
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "threshold crossings"
+    },
+    {
+      "term": "latent dynamics"
+    },
+    {
+      "term": "cursor control"
+    },
+    {
+      "term": "motor cortex"
+    }
+  ],
+  "source_hash": "db5301c2f1678349a31e5e4dc4edf260a2513c46a54f757a5534641b34ec2f4f"
+}
