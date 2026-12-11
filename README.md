@@ -29,6 +29,6 @@ Upstream preprocessing downsampled 30 kHz recordings and extracted threshold-cro
 
 ## Ethics
 
-> Permission for this study was granted by the U.S. FDA (Investigational Device Exemption #G090003) and the IRBs of Massachusetts General Hospital, Providence VA Medical Center, and Brown University.
+> Permission for this study was granted by the U.S. FDA (Investigational Device Exemption #G090003) and the IRBs of Massachusetts General Hospital, Providence VA Medical Center, and Brown University. The participant gave informed consent to the study and the resulting publications. Every experiment involving animals, human participants, or clinical samples have been carried out following a protocol approved by an ethical commission. Each human participant gave informed written consent.
 
 Source: Karpowicz et al. (2025), *Nature Communications*, doi:10.1038/s41467-025-59652-y.
