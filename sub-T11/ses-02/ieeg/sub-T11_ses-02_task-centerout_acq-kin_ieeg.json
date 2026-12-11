@@ -1,0 +1,15 @@
+{
+  "TaskName": "centerout",
+  "TaskDescription": "Continuous 50 Hz 2D cursor/target positions, velocities, block number, and condition ID (MISC channels) for centerout task.",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60,
+  "RecordingDuration": 1730.62,
+  "RecordingType": "continuous",
+  "iEEGReference": "n/a",
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 8
+}

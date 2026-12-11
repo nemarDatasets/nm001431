@@ -1,0 +1,9 @@
+{
+  "age": {
+    "Description": "Participant age withheld (n/a) for rare implanted clinical tetraplegia cohort de-identification",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Participant sex withheld (n/a) for rare implanted clinical tetraplegia cohort de-identification"
+  }
+}

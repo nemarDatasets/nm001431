@@ -1,0 +1,37 @@
+{
+  "onset": {
+    "Description": "Trial start time relative to recording start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Trial duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Center-out cursor control trial category combining calibration/evaluation status and trial outcome",
+    "Levels": {
+      "centerout_calibration_success": "Decoder calibration trial where the target sequence was correctly repeated",
+      "centerout_calibration_failure": "Decoder calibration trial where the target sequence was not correctly repeated",
+      "centerout_evaluation_success": "Closed-loop evaluation trial where the target sequence was correctly repeated",
+      "centerout_evaluation_failure": "Closed-loop evaluation trial where the target sequence was not correctly repeated"
+    }
+  },
+  "cond_id": {
+    "Description": "Condition identifier corresponding to the instructed target location"
+  },
+  "tgt_x": {
+    "Description": "x-position of the center of the cued target"
+  },
+  "tgt_y": {
+    "Description": "y-position of the center of the cued target"
+  },
+  "result": {
+    "Description": "1 if the trial was part of a correctly repeated sequence, 0 otherwise"
+  },
+  "is_calibration": {
+    "Description": "1 if the trial belonged to a calibration block, 0 otherwise"
+  },
+  "block_num": {
+    "Description": "Block number within the research session"
+  }
+}

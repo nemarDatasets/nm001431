@@ -1,0 +1,20 @@
+{
+  "TaskName": "centerout",
+  "TaskDescription": "Center-out cursor control task to one of four targets performed by BrainGate2 participant T11 using a 192-channel dual Utah-array iBCI.",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "ThresholdCrossings": {
+      "BinSizeMs": 20,
+      "Note": "30 kHz broadband neural signals were digitally downsampled and threshold crossings were extracted in 20 ms bins (units: spk/20ms)."
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 1730.62,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 192,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

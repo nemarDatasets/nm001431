@@ -1,0 +1,48 @@
+{
+  "Name": "Data from: Stabilizing brain-computer interfaces through alignment of latent dynamics",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "BrainGate / NOMAD 20 ms Binned Threshold-Crossing Pipeline",
+      "Description": "30 kHz intracortical recordings were digitally downsampled and threshold crossings were aggregated into 20 ms bins (50 Hz) as released in Dryad doi:10.5061/dryad.q83bk3jtp."
+    },
+    {
+      "Name": "NEMAR BIDS-iEEG Converter",
+      "Version": "1.0.0"
+    }
+  ],
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Karpowicz, Brianna M.",
+    "Ali, Yahia H.",
+    "Wimalasena, Lahiru N.",
+    "Sedler, Andrew R.",
+    "Keshtkaran, Mohammad Reza",
+    "Bodkin, Kevin",
+    "Ma, Xuan",
+    "Rubin, Daniel B.",
+    "Williams, Ziv M.",
+    "Cash, Sydney S.",
+    "Hochberg, Leigh R.",
+    "Miller, Lee E.",
+    "Pandarinath, Chethan"
+  ],
+  "EthicsApprovals": [
+    "Permission for this study was granted by the U.S. FDA (Investigational Device Exemption #G090003) and the IRBs of Massachusetts General Hospital, Providence VA Medical Center, and Brown University."
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.q83bk3jtp",
+    "https://doi.org/10.1038/s41467-025-59652-y",
+    "https://doi.org/10.1101/2022.04.06.487388"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.q83bk3jtp",
+      "DOI": "10.5061/dryad.q83bk3jtp",
+      "Version": "5"
+    }
+  ],
+  "HowToAcknowledge": "Please cite Karpowicz et al. (2025), Nature Communications (doi:10.1038/s41467-025-59652-y) and the Dryad dataset release (doi:10.5061/dryad.q83bk3jtp)."
+}
