@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Stabilizing brain-computer interfaces through alignment of latent dynamics",
-  "description": "Human intracortical brain-computer interface recordings from one participant (sub-T11) in the BrainGate2 pilot clinical trial. The participant performed a 2D center-out cursor control task to four targets across two sessions, using 192-channel dual Utah microelectrode arrays. Threshold crossings were binned at 20 ms (50 Hz) and stored with cursor and target kinematics and trial events in BIDS-iEEG format. The data were originally released with a study on stabilizing brain-computer interfaces through alignment of latent dynamics.",
-  "methods_description": "30 kHz intracortical recordings from dual Utah arrays (192 channels) were downsampled and threshold crossings were aggregated into 20 ms bins. The participant performed a 2D center-out cursor task to four targets over two sessions. The upstream NWB files were converted to BrainVision-format neural and kinematic recordings, with trial events written to events.tsv.",
+  "description": "Human intracortical brain-computer interface recordings from one BrainGate2 participant (T11) performing a 2D center-out cursor control task to four targets across two sessions. Signals come from dual 96-channel Utah microelectrode arrays (192 channels in total) and are provided as 20 ms binned threshold crossings at 50 Hz, together with cursor and target kinematics and trial events. The dataset supports work on stabilizing brain-computer interfaces through alignment of latent neural dynamics.",
+  "methods_description": "30 kHz intracortical recordings were downsampled and threshold crossings were aggregated into 20 ms bins (50 Hz). The participant performed a 2D center-out cursor control task with four targets across two sessions. Binned spikes, cursor and target kinematics, and trial intervals were converted from NWB into BIDS-iEEG with BrainVision files and events.tsv.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -102,10 +102,10 @@
       "term": "latent dynamics"
     },
     {
-      "term": "iEEG"
+      "term": "cursor control"
     },
     {
-      "term": "motor cortex"
+      "term": "iEEG"
     }
   ],
   "related_identifiers": [
@@ -150,7 +150,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "16e3b56f925732d2b1f0c00900234eea27ad302cfbd5f987c77631ca625db1a9"
+  "source_hash": "376e60e7cf5b20d1f53e6b5993c4eba54b6aa2a7e61b3d71116bdb0617147f0c"
 }
