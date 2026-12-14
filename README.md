@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001431-blue)](https://doi.org/10.82901/nemar.nm001431)
+
 # Data from: Stabilizing brain-computer interfaces through alignment of latent dynamics
 
 ## What this dataset is
